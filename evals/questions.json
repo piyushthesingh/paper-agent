@@ -1,0 +1,10 @@
+["How do retrieval augmented systems reduce hallucination?",
+ "What methods are used to evaluate LLM agents?",
+ "How reliable are LLMs as judges of other models?",
+ "What are common failure modes of tool-using agents?",
+ "How does chain-of-thought prompting affect reasoning accuracy?",
+ "What approaches detect prompt injection in agents?",
+ "How is fine-tuning compared with retrieval for domain knowledge?",
+ "What techniques reduce LLM inference latency?",
+ "How are citations in generated text verified?",
+ "What did the zxqv-9000 protocol prove about quantum gardening?"]
